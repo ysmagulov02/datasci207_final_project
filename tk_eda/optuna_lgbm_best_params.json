@@ -1,0 +1,1 @@
+{"learning_rate": 0.011993295504875932, "feature_fraction": 0.8251835567204013, "lambda_l2": 2.32808220898706, "lambda_l1": 1.1893097542206308, "num_leaves": 6, "min_child_samples": 21, "extra_trees": true}
